@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Solara Cannes | Luxury Hotel on the Riviera</title>
+  <meta name="description" content="Maison Solara Cannes is a fictional luxury hotel concept with sunlit suites, Riviera dining, private beach experiences, and refined wellness.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#home" aria-label="Maison Solara Cannes home">
+      <span class="brand-mark">MS</span>
+      <span>
+        <strong>Maison Solara</strong>
+        <small>Cannes</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" data-nav>
+      <a href="#suites">Suites</a>
+      <a href="#beach">Beach</a>
+      <a href="#dining">Dining</a>
+      <a href="#wellness">Wellness</a>
+      <a href="#events">Events</a>
+      <a class="nav-cta" href="#booking">Reserve</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Cannes, Côte d’Azur</p>
+        <h1>Maison Solara Cannes</h1>
+        <p class="hero-copy">A sunlit Riviera retreat with sea-view suites, private beach rituals, terrace dining, and calm days shaped by Mediterranean light.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#booking">Check Availability</a>
+          <a class="button button-secondary" href="#suites">Explore Suites</a>
+        </div>
+      </div>
+      <form class="booking-panel reveal" id="booking" aria-label="Booking request">
+        <label>
+          <span>Arrival</span>
+          <input type="date" name="arrival">
+        </label>
+        <label>
+          <span>Departure</span>
+          <input type="date" name="departure">
+        </label>
+        <label>
+          <span>Guests</span>
+          <select name="guests">
+            <option>2 Adults</option>
+            <option>1 Adult</option>
+            <option>Family Stay</option>
+            <option>Event Inquiry</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit">Reserve</button>
+      </form>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="section-kicker reveal">Riviera Ease</div>
+      <div class="intro-grid">
+        <h2 class="reveal">A bright address for Cannes mornings, beach afternoons, and golden dinners by the bay.</h2>
+        <p class="reveal">Maison Solara is imagined for travelers who want polished service without heaviness: couples escaping for a weekend, families needing space, business guests between meetings, and celebrations that deserve sea air.</p>
+      </div>
+    </section>
+
+    <section class="section-pad suites" id="suites">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Rooms & Suites</p>
+        <h2>Sea light, quiet details, generous space.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-image reveal image-reveal">
+          <img src="assets/suite-sea-view.jpg" alt="Sunlit luxury suite with open balcony doors and a sea view">
+        </article>
+        <div class="room-list">
+          <article class="room-card reveal">
+            <span>01</span>
+            <h3>Solara Sea Suite</h3>
+            <p>Open balcony, king bed, lounge area, marble bath, and sunrise breakfast service.</p>
+          </article>
+          <article class="room-card reveal">
+            <span>02</span>
+            <h3>Terrace Junior Suite</h3>
+            <p>Private outdoor seating, soft coastal palette, workspace, and family-ready options.</p>
+          </article>
+          <article class="room-card reveal">
+            <span>03</span>
+            <h3>Panorama Residence</h3>
+            <p>Two-bedroom apartment-style stay with dining room, host pantry, and bay-facing terrace.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section" id="beach">
+      <div class="parallax-panel" data-parallax>
+        <img src="assets/pool-beach.jpg" alt="Luxury pool deck and private beach overlooking the Mediterranean">
+      </div>
+      <div class="experience-copy reveal">
+        <p class="eyebrow">Beach Club</p>
+        <h2>Pool blue, white parasols, and slow afternoons beside the Mediterranean.</h2>
+        <p>Reserve loungers by the pool, settle into a private cabana, or walk down for a swim before lunch. The mood is polished, warm, and never overcomplicated.</p>
+      </div>
+    </section>
+
+    <section class="section-pad dining" id="dining">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Dining</p>
+        <h2>Terrace tables from citrus mornings to champagne evenings.</h2>
+      </div>
+      <div class="dining-layout">
+        <div class="dining-copy reveal">
+          <h3>Le Mirador</h3>
+          <p>Fresh Mediterranean plates, Riviera seafood, garden herbs, and a terrace that catches the last light over Cannes.</p>
+          <ul class="detail-list">
+            <li>Breakfast on the balcony</li>
+            <li>All-day terrace menu</li>
+            <li>Private dining for celebrations</li>
+          </ul>
+        </div>
+        <div class="dining-image reveal image-reveal">
+          <img src="assets/terrace-dining.jpg" alt="Elegant restaurant terrace at golden hour overlooking the bay">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad wellness" id="wellness">
+      <div class="wellness-image reveal image-reveal">
+        <img src="assets/spa-suite.jpg" alt="Bright luxury spa suite with arched window and sea view">
+      </div>
+      <div class="wellness-copy reveal">
+        <p class="eyebrow">Wellness</p>
+        <h2>Quiet rituals after bright days.</h2>
+        <p>Softly lit treatment rooms, a private soaking suite, restorative massage, and simple wellness programming for guests who want to reset without disappearing from Cannes.</p>
+        <a class="text-link" href="#booking">Plan a wellness stay</a>
+      </div>
+    </section>
+
+    <section class="section-pad events" id="events">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Events</p>
+        <h2>For weddings, meetings, premieres, and long lunches that become stories.</h2>
+      </div>
+      <div class="event-grid">
+        <article class="event-card reveal">
+          <h3>Riviera Weddings</h3>
+          <p>Sea-view ceremonies, terrace dinners, and guest rooms under one bright roof.</p>
+        </article>
+        <article class="event-card reveal">
+          <h3>Business Retreats</h3>
+          <p>Light-filled salons, private dining, fast planning, and calm service between Cannes appointments.</p>
+        </article>
+        <article class="event-card reveal">
+          <h3>Festival Stays</h3>
+          <p>Discreet arrivals, late suppers, and concierge support during Cannes’ busiest weeks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery" aria-label="Hotel gallery">
+      <img class="reveal" src="assets/hero-terrace.jpg" alt="Maison Solara terrace and hotel facade overlooking the Riviera">
+      <img class="reveal" src="assets/suite-sea-view.jpg" alt="Sea-view hotel suite with pale interiors">
+      <img class="reveal" src="assets/pool-beach.jpg" alt="Pool and beach club with white parasols">
+      <img class="reveal" src="assets/terrace-dining.jpg" alt="Outdoor dining table at sunset in Cannes">
+    </section>
+
+    <section class="section-pad contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Reservations</p>
+        <h2>Begin with dates, a room style, or the kind of stay you want.</h2>
+        <p>Our fictional reservation desk will shape a Cannes stay around suites, beach time, dining, wellness, meetings, or celebrations.</p>
+      </div>
+      <form class="contact-form reveal" aria-label="Contact request">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your name">
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com">
+        </label>
+        <label>
+          <span>Request</span>
+          <textarea name="request" rows="4" placeholder="Suite stay, event, wellness weekend..."></textarea>
+        </label>
+        <button class="button button-primary" type="submit">Send Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Maison Solara Cannes</p>
+    <p>Fictional luxury hotel concept for a static website prototype.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
